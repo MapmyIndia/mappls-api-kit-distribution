@@ -25,7 +25,7 @@ Our APIs, SDKs, and live updating map data available for [200+ countries & terri
 This library is available through `CocoaPods`. Add the following line to your `Podfile`:
 
 ```ruby
-pod 'MapplsAPIKit', '2.0.39'
+pod 'MapplsAPIKit', '2.0.40'
 ```
 
 Then run `pod repo update && pod install` and open the resulting Xcode workspace.
@@ -47,10 +47,11 @@ This library depends on `MapplsAPICore`. When you install `MapplsAPIKit` through
 
 ## [Version History](#Version-History)
 
-> **Latest release · `2.0.39`** — 19 Oct 2026 · See [CHANGELOG.md](CHANGELOG.md) for full release notes.
+> **Latest release · `2.0.40`** — 02 Dec 2026 · See [CHANGELOG.md](CHANGELOG.md) for full release notes.
 
 | Version | Dated | Description |
 | :---: | :---: | :--- |
+| `2.0.40` | 02 Dec 2026 | Fixed a crash when parsing directions responses with missing or malformed lane data. |
 | **`2.0.39`** | 19 Oct 2026 | Added `lang` to `RouteOptions`; `responseLanguage` in POI Along the Route is now a `String`. |
 | `2.0.38` | 25 Sep 2026 | Renamed `searchType` to `global`; added `responseLanguage`, response `lang`, and `isKeyword`. |
 | `2.0.37` | 17 Jul 2026 | Improvements and bug fixes. |
