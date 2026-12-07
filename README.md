@@ -22,10 +22,13 @@ Our APIs, SDKs, and live updating map data available for [200+ countries & terri
 
 ### CocoaPods
 
+> [!WARNING]
+> **CocoaPods deprecated:** CocoaPods distribution is deprecated starting with version **2.0.40**. Prefer Swift Package Manager for new installations and updates.
+
 This library is available through `CocoaPods`. Add the following line to your `Podfile`:
 
 ```ruby
-pod 'MapplsAPIKit', '2.0.40'
+pod 'MapplsAPIKit', '2.0.39'
 ```
 
 Then run `pod repo update && pod install` and open the resulting Xcode workspace.
